@@ -2,7 +2,7 @@
 - data de uso: 09:31 01/12/2026
 - versão gratuita ou paga: GEMINI PLUS
 - O link para sua conversa. Para isso, use a ferramenta de compartilhar do seu assistente.
-- https://share.gemini.google/hRjo020YrXe7
+- [https://share.gemini.google/hRjo020YrXe7](https://share.gemini.google/UgYkvJxMsLC2)
 ## Parte 2
 Como a resposta mudou com a mudança do meu prompt, no meu prompt eu informei o meu curso e as cadeiras que estou terminando nesse primeiro semestre,
 com base nisso ele relacionou conhecimentos especias de cada cadeira frequentada com o Problema de P=NP.
